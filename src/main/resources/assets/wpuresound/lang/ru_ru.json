@@ -1,0 +1,52 @@
+{
+	"key.wpuresound.open": "Открыть wPureSound",
+	"category.wpuresound": "wPureSound",
+
+	"wpuresound.gui.title": "wPureSound",
+
+	"wpuresound.gui.category.equalizer": "Эквалайзер",
+	"wpuresound.gui.category.equalizer.tooltip": "10-полосный эквалайзер",
+	"wpuresound.gui.group.bands": "Полосы",
+	"wpuresound.gui.group.actions": "Действия",
+	"wpuresound.gui.group.general": "Общее",
+	"wpuresound.gui.group.categories": "Категории",
+	"wpuresound.gui.group.effects": "Эффекты",
+	"wpuresound.gui.group.apply": "Применить",
+	"wpuresound.gui.group.save": "Сохранить",
+
+	"wpuresound.gui.reset": "Сброс",
+	"wpuresound.gui.reset.desc": "Сбросить эквалайзер в 0 dB",
+
+	"wpuresound.gui.master.volume": "Общая громкость",
+	"wpuresound.gui.master.pan": "Баланс (Pan)",
+	"wpuresound.gui.master.width": "3D-панорама (Width)",
+	"wpuresound.gui.master.width.desc": "Расширяет стереобазу, делая звук более объёмным",
+	"wpuresound.gui.master.footstep": "Громкость шагов игрока",
+
+	"wpuresound.gui.env.footsteps": "Шаги игрока",
+	"wpuresound.gui.env.blocks": "Звуки блоков",
+	"wpuresound.gui.env.ambient": "Атмосфера",
+	"wpuresound.gui.env.mobs": "Звуки мобов",
+	"wpuresound.gui.env.reverb": "Реверберация",
+	"wpuresound.gui.env.underwater": "Подводный фильтр",
+
+	"wpuresound.gui.category.master": "Мастер",
+	"wpuresound.gui.category.environment": "Окружение",
+	"wpuresound.gui.category.presets": "Пресеты",
+	"wpuresound.gui.category.presets.tooltip": "Готовые и пользовательские пресеты",
+
+	"wpuresound.gui.preset.apply": "Применить",
+	"wpuresound.gui.preset.apply.desc": "Применить пресет «%s»",
+	"wpuresound.gui.preset.save": "Сохранить текущие как пресет",
+	"wpuresound.gui.preset.save.desc": "Сохранить текущие настройки в пользовательский пресет",
+	"wpuresound.gui.preset.manage": "Управление пресетами",
+	"wpuresound.gui.preset.manage.desc": "ЛКМ — применить, ПКМ — удалить",
+	"wpuresound.gui.preset.manage.hint": "ЛКМ — применить, ПКМ — удалить",
+
+	"wpuresound.gui.db": "%s дБ",
+	"wpuresound.gui.value": "%s",
+	"wpuresound.gui.percent": "%s%%",
+
+	"wpuresound.gui.cancel": "Отмена",
+	"wpuresound.gui.back": "Назад"
+}

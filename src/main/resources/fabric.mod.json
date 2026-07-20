@@ -1,0 +1,39 @@
+{
+	"schemaVersion": 1,
+	"id": "wpuresound",
+	"version": "${version}",
+	"name": "wPureSound",
+	"description": "Клиентский мод с красивым эквалайзером и тонкой настройкой звука.",
+	"authors": [
+		"wPureSound"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/wPureSound/wPureSound"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/wpuresound/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.wpuresound.WPSoundClient"
+		],
+		"modmenu": [
+			"com.wpuresound.compat.ModMenuCompat"
+		]
+	},
+	"mixins": [
+		{
+			"config": "wpuresound.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.2",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*",
+		"yet_another_config_lib_v3": "*",
+		"modmenu": "*"
+	}
+}

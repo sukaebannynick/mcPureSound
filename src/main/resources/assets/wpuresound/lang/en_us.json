@@ -1,0 +1,52 @@
+{
+	"key.wpuresound.open": "Open wPureSound",
+	"category.wpuresound": "wPureSound",
+
+	"wpuresound.gui.title": "wPureSound",
+
+	"wpuresound.gui.category.equalizer": "Equalizer",
+	"wpuresound.gui.category.equalizer.tooltip": "10-band equalizer",
+	"wpuresound.gui.group.bands": "Bands",
+	"wpuresound.gui.group.actions": "Actions",
+	"wpuresound.gui.group.general": "General",
+	"wpuresound.gui.group.categories": "Categories",
+	"wpuresound.gui.group.effects": "Effects",
+	"wpuresound.gui.group.apply": "Apply",
+	"wpuresound.gui.group.save": "Save",
+
+	"wpuresound.gui.reset": "Reset",
+	"wpuresound.gui.reset.desc": "Reset equalizer to 0 dB",
+
+	"wpuresound.gui.master.volume": "Master Volume",
+	"wpuresound.gui.master.pan": "Balance (Pan)",
+	"wpuresound.gui.master.width": "3D Panorama (Width)",
+	"wpuresound.gui.master.width.desc": "Widens the stereo base, making sound more spacious",
+	"wpuresound.gui.master.footstep": "Player Footstep Volume",
+
+	"wpuresound.gui.env.footsteps": "Player Footsteps",
+	"wpuresound.gui.env.blocks": "Block Sounds",
+	"wpuresound.gui.env.ambient": "Ambience",
+	"wpuresound.gui.env.mobs": "Mob Sounds",
+	"wpuresound.gui.env.reverb": "Reverb",
+	"wpuresound.gui.env.underwater": "Underwater Filter",
+
+	"wpuresound.gui.category.master": "Master",
+	"wpuresound.gui.category.environment": "Environment",
+	"wpuresound.gui.category.presets": "Presets",
+	"wpuresound.gui.category.presets.tooltip": "Built-in and user presets",
+
+	"wpuresound.gui.preset.apply": "Apply",
+	"wpuresound.gui.preset.apply.desc": "Apply preset '%s'",
+	"wpuresound.gui.preset.save": "Save current as preset",
+	"wpuresound.gui.preset.save.desc": "Save current settings as a user preset",
+	"wpuresound.gui.preset.manage": "Manage presets",
+	"wpuresound.gui.preset.manage.desc": "LMB - apply, RMB - delete",
+	"wpuresound.gui.preset.manage.hint": "LMB - apply, RMB - delete",
+
+	"wpuresound.gui.db": "%s dB",
+	"wpuresound.gui.value": "%s",
+	"wpuresound.gui.percent": "%s%%",
+
+	"wpuresound.gui.cancel": "Cancel",
+	"wpuresound.gui.back": "Back"
+}

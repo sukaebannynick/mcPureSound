@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "com.wpuresound.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"SoundManagerMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
